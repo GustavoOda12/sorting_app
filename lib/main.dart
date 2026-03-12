@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:sorting_app/components/sorting_button.dart';
 
 void main() {
   runApp(SortingHatApp());
@@ -24,9 +25,23 @@ class SortingHatScreen extends StatefulWidget{
 }
 
 class _SortingScreenState extends State<SortingHatScreen>{
+
+  SortingState state = SortingState.idle;
+  List<String> houses = ["Grifinoria", "Sonserina", "Lufa-Lufa", "Corvinal"];
+
+  String houseSelecionada = "";
+
+  void sortHouse() {
+
+  }
+
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Column(
+      children: [
+        SortingButton(state: state, onPressed: sortHouse)
+      ],
+    );
   }
 }
 
