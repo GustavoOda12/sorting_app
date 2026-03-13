@@ -75,7 +75,7 @@ flutter:
   fonts:
     - family: HarryPotter
       fonts:
-        - asset: assets/fonts/harryp__.ttf
+        - asset: assets/font/harryp__.ttf
   #       - asset: fonts/Schyler-Italic.ttf
   #         style: italic
   #   - family: Trajan Pro
